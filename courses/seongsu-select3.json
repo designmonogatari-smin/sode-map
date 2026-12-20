@@ -1,0 +1,43 @@
+{
+  "id": "seongsu-select3",
+  "title_ja": "聖水セレクトショップ3選",
+  "post": "https://www.instagram.com/sode.jp/",
+  "checked_at": "2026-12-05",
+  "example": true,
+  "station": { "name_ja": "聖水駅 3番出口", "lat": 37.5446, "lng": 127.0559 },
+  "spots": [
+    {
+      "no": 1,
+      "name_ja": "ショップA",
+      "name_ko": "가게 A",
+      "lat": 37.5452,
+      "lng": 127.0537,
+      "note_ja": "聖水駅から徒歩5分",
+      "closed_ja": null,
+      "checked_at": "2026-12-05"
+    },
+    {
+      "no": 2,
+      "name_ja": "ショップB",
+      "name_ko": "가게 B",
+      "lat": 37.5466,
+      "lng": 127.0551,
+      "note_ja": "1から徒歩4分",
+      "closed_ja": "月曜定休",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "no": 3,
+      "name_ja": "ショップC",
+      "name_ko": "가게 C",
+      "lat": 37.5458,
+      "lng": 127.0577,
+      "note_ja": "2から徒歩6分",
+      "closed_ja": null,
+      "checked_at": "2026-12-05"
+    }
+  ],
+  "sessions": [
+    { "date": "2027-01-16", "start": "14:00", "seats_left": 2, "status": "open" }
+  ]
+}
